@@ -1,0 +1,185 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial;
+}
+
+body{
+  background:#fafafa;
+}
+
+/* NAVBAR */
+.navbar{
+  position:sticky;
+  top:0;
+  background:white;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:12px 20px;
+  border-bottom:1px solid #ddd;
+  z-index:100;
+}
+
+.logo{
+  font-size:22px;
+  font-weight:bold;
+}
+
+.search input{
+  padding:6px 12px;
+  border:1px solid #ddd;
+  border-radius:6px;
+  width:250px;
+}
+
+.nav-icons i{
+  margin:0 8px;
+  font-size:18px;
+  cursor:pointer;
+}
+
+/* MAIN */
+.main{
+  display:flex;
+  justify-content:center;
+  gap:30px;
+  margin-top:20px;
+}
+
+/* FEED */
+.feed{
+  width:500px;
+}
+
+/* STORIES */
+.stories{
+  display:flex;
+  gap:10px;
+  padding:10px;
+  background:white;
+  border:1px solid #ddd;
+  overflow-x:auto;
+  border-radius:10px;
+}
+
+.story{
+  width:55px;
+  height:55px;
+  border-radius:50%;
+  background:linear-gradient(45deg,red,orange,purple);
+  flex-shrink:0;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.story:hover{
+  transform:scale(1.1);
+}
+
+/* POST */
+.post{
+  background:white;
+  border:1px solid #ddd;
+  margin-top:20px;
+  border-radius:10px;
+  overflow:hidden;
+  transition:0.3s;
+}
+
+.post:hover{
+  box-shadow:0 10px 20px rgba(0,0,0,0.1);
+}
+
+.post-header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:10px;
+}
+
+.post-header div{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+.avatar{
+  width:40px;
+  height:40px;
+  border-radius:50%;
+  background:#ccc;
+}
+
+.post-image{
+  width:100%;
+  height:300px;
+  background:#ddd;
+}
+
+.post-actions{
+  display:flex;
+  justify-content:space-between;
+  padding:10px;
+  font-size:20px;
+}
+
+.post-actions i{
+  margin-right:10px;
+  cursor:pointer;
+}
+
+.post-actions i:hover{
+  color:red;
+}
+
+.save{
+  margin-left:auto;
+}
+
+.post-info{
+  padding:10px;
+}
+
+/* SIDEBAR */
+.sidebar{
+  width:250px;
+  position:sticky;
+  top:80px;
+  height:fit-content;
+}
+
+.profile{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  margin-bottom:20px;
+}
+
+.suggest-title{
+  margin:10px 0;
+  color:gray;
+}
+
+.suggest{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin:10px 0;
+}
+
+.suggest button{
+  background:#0095f6;
+  border:none;
+  color:white;
+  padding:5px 10px;
+  border-radius:5px;
+  cursor:pointer;
+}
+
+/* SMALL AVATAR */
+.small{
+  width:30px;
+  height:30px;
+}
